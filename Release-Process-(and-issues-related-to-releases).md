@@ -1,1 +1,1 @@
-This is a placeholder for issue #292
+This is a placeholder for issue [#292](https://github.com/ExaWorks/psi-j-python/issues/292)
